@@ -3,7 +3,7 @@ module go.patchbase.net/agent
 go 1.27
 
 require (
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.patchbase.net/proto/agent v0.0.0
